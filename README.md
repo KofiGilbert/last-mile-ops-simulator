@@ -1,7 +1,7 @@
 # Running 5,000 deliveries a day: a simulation study of last-mile operations
 
-For four years I ran a delivery fleet in Accra through a Bolt Foods joint venture:
-roughly **250 drivers moving 5,000+ meals a day**. Every operational argument we had came
+As a data analyst at Viva Technologies in Accra, I worked on a delivery operation of
+roughly **250 drivers moving 5,000+ orders a day**. Every operational argument we had came
 down to the same three questions. This discrete-event simulator finally settles them.
 
 ## The study, chart by chart
